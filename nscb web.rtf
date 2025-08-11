@@ -1,0 +1,79 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2759
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\froman\fcharset0 Times-Roman;}
+{\colortbl;\red255\green255\blue255;\red0\green0\blue0;}
+{\*\expandedcolortbl;;\cssrgb\c0\c0\c0;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\deftab720
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs24 \cf0 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 <!doctype html>\
+\
+<div class="grid two">\
+<div>\
+<strong>Not So Christian Brothers</strong><br />\
+<span class="help">\'a9 <span id="yr"></span> All rights reserved.</span>\
+</div>\
+<div class="help" style="text-align:right">\
+<a href="#">Privacy Policy</a> \'b7 <a href="#">Terms</a> \'b7 <a href="#">Media Kit</a>\
+</div>\
+</div>\
+</footer>\
+\
+<!-- Minimal JS: form handling + small UX touches -->\
+<script>\
+// Year in footer\
+document.getElementById('yr').textContent = new Date().getFullYear();\
+\
+// Agony Uncle form \uc0\u8594  Formspree (replace YOUR_ID)\
+// If you prefer Netlify Forms, delete this JS block and use native Netlify submission instead.\
+const agonyForm = document.getElementById('agonyForm');\
+const statusEl = document.getElementById('formStatus');\
+const FORMSPREE_ENDPOINT = 'https://formspree.io/f/YOUR_ID'; // TODO: replace with your Formspree endpoint\
+\
+if (agonyForm) \{\
+agonyForm.addEventListener('submit', async (e) => \{\
+e.preventDefault();\
+statusEl.hidden = false;\
+statusEl.textContent = 'Sending\'85';\
+\
+// Honeypot\
+const hp = agonyForm.querySelector('input[name="company"]').value.trim();\
+if (hp) \{ statusEl.textContent = 'Error: please try again.'; return; \}\
+\
+const formData = new FormData(agonyForm);\
+try \{\
+const res = await fetch(FORMSPREE_ENDPOINT, \{\
+method: 'POST',\
+headers: \{ 'Accept': 'application/json' \},\
+body: formData\
+\});\
+if (res.ok) \{\
+agonyForm.reset();\
+statusEl.textContent = 'Thanks \'97 your message was sent. Rebecca reads every submission.';\
+\} else \{\
+statusEl.textContent = 'Hmm, something went wrong. Please email us instead.';\
+\}\
+\} catch (err) \{\
+statusEl.textContent = 'Network error. Please try again in a moment.';\
+\}\
+\});\
+\}\
+\
+// Faux newsletter (replace with ESP or Squarespace Email Campaigns)\
+const nl = document.getElementById('nl');\
+const nlStatus = document.getElementById('nlStatus');\
+if (nl) \{\
+nl.addEventListener('submit', (e) => \{\
+e.preventDefault();\
+nlStatus.textContent = 'Subscribed. Check your inbox to confirm.';\
+nl.reset();\
+\});\
+\}\
+</script>\
+\
+<!-- Analytics (drop in your GA4 / GTM) -->\
+<!-- <script>/* GA4 or GTM here */</script> -->\
+</body>\
+</html>\
+}

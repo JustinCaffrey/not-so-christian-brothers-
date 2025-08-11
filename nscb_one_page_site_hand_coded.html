@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Not So Christian Brothers — Official Site</title>
+  <meta name="description" content="Not So Christian Brothers: real talk for men 40–70 (and the women who love them). Listen, watch, and send your question to The Brothers’ Agony Uncle." />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Not So Christian Brothers — Official Site" />
+  <meta property="og:description" content="Real talk for men 40–70 (and the women who love them). Listen, watch, and send your question to The Brothers’ Agony Uncle." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://example.com" />
+  <meta property="og:image" content="https://example.com/og-image.jpg" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Not So Christian Brothers — Official Site" />
+  <meta name="twitter:description" content="Real talk for men 40–70 (and the women who love them). Listen, watch, and send your question to The Brothers’ Agony Uncle." />
+  <meta name="twitter:image" content="https://example.com/og-image.jpg" />
+
+  <!-- Favicon (replace) -->
+  <link rel="icon" href="/favicon.ico" />
+
+  <!-- JSON-LD (replace placeholders) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "PodcastSeries",
+    "name": "Not So Christian Brothers",
+    "url": "https://example.com",
+    "sameAs": [
+      "https://podcasts.apple.com/your-show",
+      "https://open.spotify.com/show/your-show",
+      "https://youtube.com/@notsochristianbrothers"
+    ],
+    "inLanguage": "en",
+    "description": "Real talk for men 40–70—and the women who want the unfiltered version."
+  }
+  </script>
+
+  <style>
+    :root{
+      --bg: #0f0f10;            /* near-black */
+      --ink: #f7f7f5;          /* warm white */
+      --muted: #b9b9b4;        /* muted text */
+      --brand: #e1c48f;        /* warm gold */
+      --card: #171718;         /* card bg */
+      --accent: #7aa8ff;       /* accent */
+      --maxw: 1100px;
+      --radius: 18px;
+      --shadow: 0 10px 30px rgba(0,0,0,.35);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Inter,Ubuntu,"Helvetica Neue",Arial,sans-serif}
+    img{max-width:100%;display:block}
+    a{color:var(--ink);text-decoration:none}
+    a.cta{display:inline-flex;align-items:center;gap:.6rem;padding:.9rem 1.1rem;border-radius:999px;background:var(--brand);color:#1a1a1a;font-weight:700}
+    a.cta.secondary{background:#2a2a2c;color:var(--ink);border:1px solid #3a3a3d}
+    header{position:sticky;top:0;background:rgba(15,15,16,.7);backdrop-filter:saturate(160%) blur(10px);border-bottom:1px solid #222;z-index:30}
+    .nav{max-width:var(--maxw);margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:14px 18px}
+    .brand{display:flex;align-items:center;gap:.75rem;font-weight:800;letter-spacing:.2px}
+    .brand .dot{width:10px;height:10px;border-radius:50%;background:var(--brand)}
+    .nav a{opacity:.9}
+    .nav a:hover{opacity:1}
+
+    .wrap{max-width:var(--maxw);margin:0 auto;padding:0 18px}
+
+    .hero{display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:center;padding:72px 0}
+    .hero h1{font-size:clamp(2rem,3.6vw,3.2rem);line-height:1.1;margin:.25rem 0 .75rem 0}
+    .eyebrow{display:inline-block;font-weight:700;color:var(--brand);letter-spacing:.12em;text-transform:uppercase;font-size:.8rem}
+    .lede{color:var(--muted);font-size:1.125rem;max-width:52ch}
+    .cta-row{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.25rem 0 0 0}
+
+    .card{background:var(--card);border:1px solid #222;border-radius:var(--radius);box-shadow:var(--shadow)}
+    .section{padding:56px 0}
+    .section h2{font-size:1.75rem;line-height:1.2;margin:0 0 1rem 0}
+    .grid{display:grid;gap:18px}
+
+    .two{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .three{grid-template-columns:repeat(3,minmax(0,1fr))}
+
+    .pill{display:inline-block;padding:.25rem .6rem;border-radius:999px;background:#242427;color:var(--muted);font-size:.82rem;border:1px solid #303033}
+
+    .hosts .card{padding:18px}
+    .host{display:grid;grid-template-columns:72px 1fr;gap:14px;align-items:center}
+    .avatar{width:72px;height:72px;border-radius:50%;background:#262628;border:1px solid #323235;display:flex;align-items:center;justify-content:center;color:#8a8a8f;font-weight:800}
+    .host h3{margin:0;font-size:1.05rem}
+    .host p{margin:.25rem 0 0 0;color:var(--muted);font-size:.95rem}
+
+    .why .point{padding:16px}
+    .why .point h3{margin:0 0 .25rem 0;font-size:1rem}
+    .why .point p{margin:0;color:var(--muted)}
+
+    .episode{overflow:hidden}
+    .episode iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:calc(var(--radius) - 6px)}
+
+    form{display:grid;gap:12px}
+    label{font-size:.95rem}
+    input,select,textarea{width:100%;padding:.8rem .9rem;background:#121214;border:1px solid #2c2c30;border-radius:12px;color:var(--ink)}
+    input::placeholder,textarea::placeholder{color:#7e7e84}
+    textarea{min-height:140px}
+    .consent{display:grid;gap:8px;color:var(--muted);font-size:.9rem}
+    .consent label{display:flex;gap:.6rem;align-items:flex-start}
+    .help{color:var(--muted);font-size:.85rem}
+    .form-footer{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center}
+    .status{font-size:.95rem}
+    .status[hidden]{display:none}
+
+    footer{padding:42px 0;color:#9b9b96;border-top:1px solid #222;margin-top:56px}
+    footer a{color:#cfcfcb}
+
+    @media (max-width: 900px){
+      .hero{grid-template-columns:1fr;gap:22px;padding:48px 0}
+      .three{grid-template-columns:1fr}
+      .two{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <a class="brand" href="#">
+        <span class="dot" aria-hidden="true"></span>
+        <span>Not So Christian Brothers</span>
+      </a>
+      <div class="cta-row">
+        <!-- Replace links below -->
+        <a class="cta secondary" href="https://podcasts.apple.com/" aria-label="Listen on Apple Podcasts">Apple</a>
+        <a class="cta secondary" href="https://open.spotify.com/" aria-label="Listen on Spotify">Spotify</a>
+        <a class="cta" href="https://youtube.com/" aria-label="Watch on YouTube">YouTube</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="wrap hero">
+      <div>
+        <span class="eyebrow">Podcast</span>
+        <h1>The conversations men should be having, but don’t</h1>
+        <p class="lede">Two brothers, two generations, and a producer who calls them on their nonsense. Honest talk about marriage, work, purpose—and everything men rarely say aloud.</p>
+        <div class="cta-row" aria-label="Subscribe">
+          <a class="cta secondary" href="https://podcasts.apple.com/">Subscribe on Apple</a>
+          <a class="cta secondary" href="https://open.spotify.com/">Follow on Spotify</a>
+          <a class="cta" href="https://youtube.com/">Watch on YouTube</a>
+        </div>
+        <div style="margin-top:12px" class="help">New 30‑minute episodes every Thursday. 10‑minute Aftershow every Saturday morning.</div>
+      </div>
+      <div class="card" style="padding:16px">
+        <!-- Replace with show artwork -->
+        <img src="https://placehold.co/900x900/png?text=Show+Artwork" alt="Not So Christian Brothers show artwork placeholder" />
+      </div>
+    </section>
+
+    <!-- WHO IT'S FOR / FORMAT -->
+    <section class="wrap section">
+      <div class="grid two">
+        <div class="card" style="padding:22px">
+          <h2>Who it’s for</h2>
+          <p><span class="pill">Core</span> Men 40–70 who want honest, practical talk about real life—mental health, marriage, work, purpose.</p>
+          <p><span class="pill">Also</span> Women who want to earwig how men actually think—partners, daughters, colleagues.</p>
+        </div>
+        <div class="card" style="padding:22px">
+          <h2>Format</h2>
+          <p><strong>Cold Open</strong> → <strong>The DM</strong> → <strong>Topic of the Week</strong>. 30 minutes, tight, story‑led. Saturday Aftershow pulls back the curtain with the producer.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY NOW / SOCIAL PROOF (short bullets, link to media kit later) -->
+    <section class="wrap section why">
+      <h2>Why now</h2>
+      <div class="grid three">
+        <div class="card point">
+          <h3>Engaged audience</h3>
+          <p>Men are searching for real guidance on relationships, purpose, health—and they’re sharing it with partners.</p>
+        </div>
+        <div class="card point">
+          <h3>Video‑first</h3>
+          <p>YouTube is the new dial—clips and shorts drive discovery, long‑form builds trust.</p>
+        </div>
+        <div class="card point">
+          <h3>Daily social</h3>
+          <p>Active posting and aftershows keep conversations going between episodes.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOSTS -->
+    <section class="wrap section hosts" id="hosts">
+      <h2>Meet the hosts</h2>
+      <div class="grid three">
+        <article class="card">
+          <div class="host">
+            <div class="avatar" aria-hidden="true">C</div>
+            <div>
+              <h3>Colm Hayes</h3>
+              <p>One of Ireland’s leading broadcasters. Stories for days, questions that bite.</p>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="host">
+            <div class="avatar" aria-hidden="true">J</div>
+            <div>
+              <h3>Justin Caffrey</h3>
+              <p>Coach (Mayo Clinic), MSc Psychology (UCD). A decade helping men tell the truth.</p>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="host">
+            <div class="avatar" aria-hidden="true">R</div>
+            <div>
+              <h3>Rebecca Horan</h3>
+              <p>Producer & award‑winning podcaster. Asks what listeners really want to know.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- LATEST EPISODE -->
+    <section class="wrap section episode" id="latest">
+      <h2>Latest episode</h2>
+      <div class="card" style="padding:12px">
+        <!-- Replace src with your YouTube video URL embed -->
+        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Latest episode" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+      </div>
+    </section>
+
+    <!-- AGONY UNCLE FORM -->
+    <section class="wrap section" id="agony-uncle">
+      <div class="grid two">
+        <div>
+          <h2>Write to the Brothers — Agony Uncle</h2>
+          <p>Got a real‑life dilemma about marriage, sex, work, or purpose? Send it here. Rebecca reads every message. We may read yours on the show (with permission).</p>
+          <div class="help">Prefer to stay private? Choose “Keep me anonymous” and use an alias.</div>
+        </div>
+        <form id="agonyForm" class="card" style="padding:18px" aria-describedby="formStatus">
+          <!-- If you want Netlify Forms instead of JS/Formspree, remove JS below and add:
+               form attributes: name="agony-uncle" method="POST" data-netlify="true" netlify-honeypot="bot-field"
+               include a hidden <input type="hidden" name="form-name" value="agony-uncle"> -->
+
+          <!-- Honeypot -->
+          <input type="text" name="company" autocomplete="off" tabindex="-1" style="position:absolute;left:-5000px" aria-hidden="true" />
+
+          <label>
+            Name or alias
+            <input name="name" type="text" placeholder="Mark / ‘LostInLeeds’" required />
+          </label>
+          <label>
+            Email (so we can reply)
+            <input name="email" type="email" inputmode="email" placeholder="you@example.com" required />
+          </label>
+          <label>
+            Age range
+            <select name="age" required>
+              <option value="" disabled selected>Select one</option>
+              <option>18–29</option>
+              <option>30–39</option>
+              <option>40–49</option>
+              <option>50–59</option>
+              <option>60–69</option>
+              <option>70+</option>
+            </select>
+          </label>
+          <label>
+            Country
+            <input name="country" type="text" placeholder="Ireland" />
+          </label>
+          <label>
+            Your story / question
+            <textarea name="message" placeholder="Tell us what’s going on…" required></textarea>
+          </label>
+          <div class="consent">
+            <label><input type="checkbox" name="read_on_show" value="yes" /> OK to read this on the show</label>
+            <label><input type="checkbox" name="anonymous" value="yes" /> Keep me anonymous (change names/details as needed)</label>
+            <label><input type="checkbox" name="agree" value="yes" required /> I agree this is general discussion only (not medical/legal/financial advice) and accept the <a href="#privacy">Privacy Policy</a>.</label>
+          </div>
+          <div class="form-footer">
+            <button class="cta" type="submit">Send to The Brothers</button>
+            <span id="formStatus" class="status" role="status" aria-live="polite" hidden></span>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER / SOCIALS -->
+    <section class="wrap section" id="newsletter">
+      <div class="grid two">
+        <div class="card" style="padding:22px">
+          <h2>Join the list</h2>
+          <p>Get one useful idea for men every week—plus episode drops, live events, and behind‑the‑scenes.</p>
+          <!-- Replace with your ESP embed later -->
+          <form id="nl" class="grid" style="grid-template-columns: 1fr auto; gap:8px">
+            <label class="sr-only" for="nl-email">Email</label>
+            <input id="nl-email" type="email" placeholder="you@example.com" required />
+            <button class="cta" type="submit">Subscribe</button>
+          </form>
+          <div id="nlStatus" class="help" role="status" aria-live="polite"></div>
+        </div>
+        <div class="card" style="padding:22px">
+          <h2>Follow</h2>
+          <p>Clips, reels, and the Aftershow every week.</p>
+          <div class="cta-row">
+            <a class="cta secondary" href="https://www.instagram.com/">Instagram</a>
+            <a class="cta secondary" href="https://www.tiktok.com/">TikTok</a>
+            <a class="cta secondary" href="https://www.linkedin.com/">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap" id="privacy">
+    <div class="grid two">
+      <div>
+        <strong>Not So Christian Brothers</strong><br />
+        <span class="help">© <span id="yr"></span> All rights reserved.</span>
+      </div>
+      <div class="help" style="text-align:right">
+        <a href="#">Privacy Policy</a> · <a href="#">Terms</a> · <a href="#">Media Kit</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Minimal JS: form handling + small UX touches -->
+  <script>
+    // Year in footer
+    document.getElementById('yr').textContent = new Date().getFullYear();
+
+    // Agony Uncle form → Formspree (replace YOUR_ID)
+    // If you prefer Netlify Forms, delete this JS block and use native Netlify submission instead.
+    const agonyForm = document.getElementById('agonyForm');
+    const statusEl = document.getElementById('formStatus');
+    const FORMSPREE_ENDPOINT = 'https://formspree.io/f/YOUR_ID'; // TODO: replace with your Formspree endpoint
+
+    if (agonyForm) {
+      agonyForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        statusEl.hidden = false;
+        statusEl.textContent = 'Sending…';
+
+        // Honeypot
+        const hp = agonyForm.querySelector('input[name="company"]').value.trim();
+        if (hp) { statusEl.textContent = 'Error: please try again.'; return; }
+
+        const formData = new FormData(agonyForm);
+        try {
+          const res = await fetch(FORMSPREE_ENDPOINT, {
+            method: 'POST',
+            headers: { 'Accept': 'application/json' },
+            body: formData
+          });
+          if (res.ok) {
+            agonyForm.reset();
+            statusEl.textContent = 'Thanks — your message was sent. Rebecca reads every submission.';
+          } else {
+            statusEl.textContent = 'Hmm, something went wrong. Please email us instead.';
+          }
+        } catch (err) {
+          statusEl.textContent = 'Network error. Please try again in a moment.';
+        }
+      });
+    }
+
+    // Faux newsletter (replace with ESP or Squarespace Email Campaigns)
+    const nl = document.getElementById('nl');
+    const nlStatus = document.getElementById('nlStatus');
+    if (nl) {
+      nl.addEventListener('submit', (e) => {
+        e.preventDefault();
+        nlStatus.textContent = 'Subscribed. Check your inbox to confirm.';
+        nl.reset();
+      });
+    }
+  </script>
+
+  <!-- Analytics (drop in your GA4 / GTM) -->
+  <!-- <script>/* GA4 or GTM here */</script> -->
+</body>
+</html>
